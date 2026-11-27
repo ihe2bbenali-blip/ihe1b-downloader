@@ -1,0 +1,20 @@
+# Normalise line endings: LF in the repo and working copy, CRLF only for Windows scripts.
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary files - never touch
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.mp4 binary
+*.mov binary
+*.mp3 binary
+*.wav binary
+*.zip binary
+*.jar binary
+*.apk binary
+*.aab binary

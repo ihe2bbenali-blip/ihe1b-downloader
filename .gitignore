@@ -1,0 +1,49 @@
+# Secrets - never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+local.properties
+credentials*.json
+service-account*.json
+
+# Dependencies / build
+node_modules/
+dist/
+build/
+.next/
+coverage/
+.turbo/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.gradle/
+*.apk
+*.aab
+
+# Editors / OS
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs / media renders
+*.log
+renders/
+
+# Android signing key folder
+credentials/
+build-log.txt
+backups/
+
+marketing/promo-video/node_modules
+marketing/promo-video/renders/
