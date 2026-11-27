@@ -4,7 +4,7 @@ Android app to **download, watch and listen** — paste or share a link from You
 SoundCloud and more, and save it as **MP4** or **MP3/M4A**. Includes **ihe1b Music**: search YouTube, play in the
 background with the screen off, playlists, likes, and offline playback of your downloads.
 
-**Download:** see [Releases](../../releases) (`ihe1b-Downloader-2.0.0.apk`, SHA-256 in `SHA256.txt`) ·
+**Download:** [ihe1b-Downloader-2.0.0.apk](https://github.com/ihe2bbenali-blip/ihe1b-downloader/raw/main/download/ihe1b-Downloader-2.0.0.apk) (Android 10+, SHA-256 in [download/SHA256.txt](download/SHA256.txt)) ·
 **Privacy:** [docs/PRIVACY_POLICY.md](docs/PRIVACY_POLICY.md) · **License:** GPL-3.0
 
 ## Features
